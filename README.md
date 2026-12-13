@@ -7,7 +7,7 @@ Estudio cómo se hacen las leyes y quiénes influyen en ellas, y uso datos para 
 **Haz clic en una bancada para abrirla:**
 
 <details open>
-<summary><img src="assets/inv.svg" width="96%" align="middle" alt="Investigación"></summary>
+<summary><picture><img src="assets/inv.svg" width="96%" align="middle" alt="Investigación"></picture></summary>
 
 - **Tesis.** *Ramas de poder ambiental: actores e intereses en la aprobación de la Ley N.º 31973*. Asesor: Jorge Aragón Trelles.
 - **GIPEL PUCP** (2024 – 2025). Grupo de Investigación del Poder Ejecutivo y Legislativo.
@@ -20,7 +20,7 @@ Estudio cómo se hacen las leyes y quiénes influyen en ellas, y uso datos para 
 </details>
 
 <details>
-<summary><img src="assets/doc.svg" width="96%" align="middle" alt="Docencia"></summary>
+<summary><picture><img src="assets/doc.svg" width="96%" align="middle" alt="Docencia"></picture></summary>
 
 - **Taller Introductorio de Python** aplicado a las ciencias sociales, Q-LAB PUCP (2026).
 - **Asistente de docencia** en el Q-LAB (2026): Fundamentos de Python, Matemática para Ciencia de Datos, Structural Econometrics in Labour Economics y E-Government Intelligence.
@@ -30,7 +30,7 @@ Estudio cómo se hacen las leyes y quiénes influyen en ellas, y uso datos para 
 </details>
 
 <details>
-<summary><img src="assets/ges.svg" width="96%" align="middle" alt="Gestión y edición"></summary>
+<summary><picture><img src="assets/ges.svg" width="96%" align="middle" alt="Gestión y edición"></picture></summary>
 
 - **Q-LAB PUCP** (2026 – hoy). Coordino la Diplomatura en Ciencia de Datos para Ciencias Sociales y Gestión Pública: más de 50 estudiantes y 10 docentes.
 - **Politai, Revista de Ciencia Política** (2021 – 2025). Presidente, director de Publicaciones y codirector. Editor responsable de tres números y coautor de dos entrevistas.
@@ -41,7 +41,7 @@ Estudio cómo se hacen las leyes y quiénes influyen en ellas, y uso datos para 
 </details>
 
 <details>
-<summary><img src="assets/fo.svg" width="96%" align="middle" alt="Formación"></summary>
+<summary><picture><img src="assets/fo.svg" width="96%" align="middle" alt="Formación"></picture></summary>
 
 - **Ciencia Política y Gobierno, PUCP** (2020 – 2026). Egresado.
 - **Winter School y Summer School, Q-LAB PUCP** (2024 – 2026). Inferencia causal, machine learning, Python y modelos de lenguaje.
@@ -51,7 +51,7 @@ Estudio cómo se hacen las leyes y quiénes influyen en ellas, y uso datos para 
 </details>
 
 <details>
-<summary><img src="assets/rec.svg" width="96%" align="middle" alt="Reconocimientos"></summary>
+<summary><picture><img src="assets/rec.svg" width="96%" align="middle" alt="Reconocimientos"></picture></summary>
 
 - **4.º de 44** en la promoción y décimo superior, PUCP.
 - **São Paulo School of Advanced Science**, FAPESP / USP (2026). Selección con financiación completa.
