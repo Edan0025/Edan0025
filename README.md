@@ -53,10 +53,11 @@ Estudio cómo se hacen las leyes y quiénes influyen en ellas, y uso datos para 
 <details>
 <summary><picture><img src="assets/rec.svg" width="96%" align="middle" alt="Reconocimientos"></picture></summary>
 
-- **4.º de 44** en la promoción y décimo superior, PUCP.
+- **Décimo superior**, Ciencia Política y Gobierno, PUCP.
 - **São Paulo School of Advanced Science**, FAPESP / USP (2026). Selección con financiación completa.
-- **Fondo concursable** para trabajo de campo, Facultad de Ciencias Sociales, PUCP (2025).
-- **Beca Summer School**, Q-LAB PUCP (2026), y **Beca 18**, PRONABEC (2020 – 2026).
+- **Fondo concursable ganado con mi tesis** para trabajo de campo, Facultad de Ciencias Sociales, PUCP (2025).
+- **Beca Summer School**, Q-LAB PUCP (2026).
+- **Beca 18** (2020 – 2026).
 
 [Ver reconocimientos en el CV interactivo](https://edan0025.github.io/?area=rec)
 
